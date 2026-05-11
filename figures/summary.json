@@ -1,0 +1,42 @@
+{
+  "instance": "toy-8c-2t-3cs",
+  "baseline": {
+    "objective": 63.84311783275211,
+    "truck_assignments": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ]
+    ],
+    "crowdshipper_assignments": {}
+  },
+  "with_crowdshippers": {
+    "objective": 39.286512984867315,
+    "truck_assignments": [
+      [
+        4,
+        5
+      ],
+      [
+        1,
+        6,
+        7
+      ]
+    ],
+    "crowdshipper_assignments": {
+      "0": 0,
+      "1": 3,
+      "2": 2
+    }
+  },
+  "savings": 24.556604847884792,
+  "savings_pct": 38.46398121127948
+}
