@@ -1,3 +1,3 @@
-"""VRPOD MILP solver — Aston PhD application p196342 companion repo."""
+"""VRPOD MILP solver."""
 
 __version__ = "0.1.0"

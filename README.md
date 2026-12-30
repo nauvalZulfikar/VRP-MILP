@@ -2,8 +2,6 @@
 
 > Mixed-Integer Linear Programming formulation of the **Vehicle Routing Problem
 > with Occasional Drivers (VRPOD)** following Archetti, Savelsbergh, & Speranza (2016).
->
-> Built for **Aston PhD application p196342** at Aston Business School.
 
 ---
 
@@ -185,7 +183,7 @@ set, and integrate with the agent-based crowd-shipper supply model in
 
 ## Author
 
-Nauval Zulfikar — MSc Business Analytics (Aston, 2024, 1:1), Distinction in **Decision Models**.
+Nauval Zulfikar — MSc Business Analytics (Aston, 2024, Distinction).
 [Portfolio](https://nauvalzulfikar.vercel.app) · [GitHub](https://github.com/nauvalZulfikar)
 
 ## License

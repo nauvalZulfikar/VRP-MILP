@@ -38,7 +38,7 @@ st.set_page_config(
 
 def sidebar_controls() -> dict:
     st.sidebar.title("📐 VRPOD MILP")
-    st.sidebar.caption("Aston PhD application prototype — p196342")
+    st.sidebar.caption("Research prototype")
 
     st.sidebar.markdown("### Instance parameters")
     n_customers = st.sidebar.slider("Number of customers", 4, 16, 8, 1)
@@ -108,10 +108,6 @@ def section_header() -> None:
         "**Mixed-Integer Linear Programming** formulation of the Vehicle Routing Problem "
         "with Occasional Drivers (Archetti, Savelsbergh & Speranza, 2016), "
         "solved with `scipy.optimize.milp` (HiGHS branch-and-bound)."
-    )
-    st.caption(
-        "Built for **Aston PhD application p196342** · Supervisors Dr. Sajadi & Dr. Al-Bazi · "
-        "Aston Business School (Operations & SCM)"
     )
     st.divider()
 
@@ -258,8 +254,7 @@ def section_about() -> None:
     st.header("ℹ️ About", anchor="about")
     st.markdown(
         """
-This prototype was built for **PhD application p196342** at Aston Business School
-(Operations & Supply Chain Management Department, supervisors Dr. Sajadi & Dr. Al-Bazi).
+This is a research prototype of vehicle routing with occasional drivers.
 
 ### MILP Formulation
 - Decision variables: `y[m,c]` (occasional driver `m` delivers customer `c`) and
@@ -280,7 +275,7 @@ Future work will replace this with explicit MTZ subtour-elimination routing, sca
 - **Cleophas et al. (2019)** — collaborative urban transportation framing
 
 ### Author
-**Nauval Zulfikar** — MSc Business Analytics (Aston, 2024, 1:1 First Class).
+**Nauval Zulfikar** — MSc Business Analytics (Aston, 2024, Distinction).
 MSc dissertation supervised by Dr. Ammar Al-Bazi.
 
 [Portfolio](https://nauvalzulfikar.vercel.app) · [GitHub](https://github.com/nauvalZulfikar) · [LinkedIn](https://linkedin.com/in/nauval-zulfikar/)
